@@ -100,7 +100,7 @@ h3 { margin: 0; font-size: 17px; }
   object-fit: contain;
   border-radius: inherit;
 }
-.entry { max-width: 840px; }
+.entry { max-width: 960px; }
 .entry-heading { display: flex; align-items: start; justify-content: space-between; gap: 30px; }
 .organisation { margin: 3px 0 0; color: var(--text); font-weight: 500; }
 .date { margin: 0; flex: none; color: var(--muted); font-size: 14px; }
