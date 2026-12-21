@@ -111,8 +111,14 @@
                 <a class="paper-link" href="assets/slt_26/poster_slt_2026.pdf" target="_blank" rel="noreferrer">Poster ↗</a>
               </p>
               <p>
-                We found that representations from self-supervised, supervised, and codec speech models track word timing along circular trajectories. This suggests that (1) circular trajectory appears to be a general property of word timing, and (2) word-level knowledge can emerge without explicit word-level supervision.
-                Subsequently, in HuBERT, we used a temporal subspace to detect word boundaries at the end of each rotation, achieving a boundary F-score of 64.3% on LibriSpeech.
+                How do neural speech models represent word timing?
+                We extended an analysis of the geometry of word-level temporal subspaces from cognitive neuroscience to nine additional speech models, investigating both averaged and individual word trajectories.
+              </p>
+              <p>
+                We found that self-supervised, supervised, and codec speech models track word timing along circular trajectories. In HuBERT, we showcased the robustness of circular trajectories by detecting word boundaries at the end of each rotation, achieving a boundary F-score of 64.3% on LibriSpeech.
+              </p>
+              <p>
+                These findings suggest that (1) circular trajectories may be a general property of word timing representations and (2) word-level knowledge can emerge without explicit word-level supervision.
               </p>
             </div>
           </article>
@@ -136,9 +142,15 @@
                 <a class="paper-link" href="assets/conll_26/poster_conll_2026_v7.pdf" target="_blank" rel="noreferrer">Poster ↗</a>
               </p>
               <p>
-                <!-- Building on the hypothesis that information about a concept is represented in a low-dimensional subspace of a neural network's high-dimensional activation space,  -->
-                We developed a framework to formalise and measure how fully a subspace captures information about a concept and how well it separates that concept from others.
-                Comparing five concept subspaces estimation methods across speech and language models, we found that probing-based estimators find more discriminative subspaces, while variance-based methods leave less information about the target concept outside the subspace. Our findings highlight the importance of considering the subspace estimation method when interpreting subspace geometry, as different methods may lead to different conclusions.
+                What does it mean for a subspace to represent a concept? We proposed that such a subspace should capture <em>all</em> information about the target concept and <em>no</em> information about unrelated concepts.
+                We formalised these two properties and developed a framework to measure them.
+              </p>
+              <p>
+                We found that probing-based estimators can find subspaces that perform as well as the full representation space on concept classification, yet substantial information about the target concept remains outside these subspaces.
+                In contrast, variance-based estimators leave less information outside, but classification performance within these subspaces can be lower than in the full space.
+              </p>
+              <p>
+                These findings highlight the importance of considering inductive biases of estimation method when interpreting subspace geometry.
               </p>
             </div>
           </article>
